@@ -1,0 +1,87 @@
+title = "The Shadow Sovereign"
+author = "Test Author"
+genre = ["fantasy", "action"]
+themes = ["power", "sacrifice", "growth"]
+synopsis = "A weak hunter discovers a mysterious system that grants him the power to level up by defeating monsters in deadly dungeons."
+
+[[characters]]
+id = "jin-woo"
+name = "Sung Jin-Woo"
+gender = "male"
+age = "mid-20s"
+appearance = "Tall, lean build with sharp features. Black hair, dark eyes. Initially looks weak and unremarkable, later becomes more imposing with a cold, confident aura."
+personality = "Determined, strategic, initially insecure but grows increasingly confident. Protects those he cares about."
+abilities = ["Shadow Extraction", "Stealth", "Enhanced Speed"]
+visual_notes = "Shadow effects around him when using powers. Eyes glow blue during combat."
+
+[characters.relationships]
+jin-ah = "younger sister, protective"
+chairman-go = "mentor figure"
+
+[[characters]]
+id = "jin-ah"
+name = "Sung Jin-Ah"
+gender = "female"
+age = "late teens"
+appearance = "Petite with long dark hair, gentle features. Often seen in school uniform or casual clothes."
+personality = "Kind, worried about her brother, brave when needed."
+abilities = []
+visual_notes = "Always drawn with softer lines compared to other characters."
+
+[[characters]]
+id = "chairman-go"
+name = "Chairman Go Gun-Hee"
+gender = "male"
+age = "elderly"
+appearance = "Tall, dignified elderly man with white hair and beard. Wears formal suits. Despite age, carries an aura of immense power."
+personality = "Wise, fair, deeply concerned about the safety of hunters and civilians."
+abilities = ["Immense magical power (retired)"]
+visual_notes = "Drawn with heavy, authoritative lines. Often backlit."
+
+[[characters]]
+id = "igris"
+name = "Igris"
+gender = "unknown"
+appearance = "Full suit of crimson-red knight armor. No visible face behind the helmet visor. Carries a longsword. Moves with elegant, deadly precision."
+personality = "Silent, loyal, honorable warrior."
+abilities = ["Swordsmanship", "Shadow Form"]
+visual_notes = "Always in dramatic poses. Red armor should be highly detailed with ornate engravings."
+
+[[locations]]
+id = "dungeon-entrance"
+name = "Gate Entrance"
+description = "A shimmering portal of blue-white energy hovering in mid-air, usually in an urban setting. Police barriers and hunter association vehicles surround it. Ominous energy radiates outward."
+visual_reference = "Think Solo Leveling gate design — vertical oval of crackling energy."
+
+[[locations]]
+id = "throne-room"
+name = "Shadow Monarch's Throne Room"
+description = "A vast, dark cathedral-like chamber with impossibly high ceilings. Rows of stone pillars line the sides. At the far end, an ornate throne sits on a raised platform. Shadows writhe along the floor and walls."
+visual_reference = "Gothic cathedral meets dark fantasy dungeon. Dramatic lighting from above."
+
+[[locations]]
+id = "hospital"
+name = "Seoul Central Hospital"
+description = "Modern hospital interior. Clean white halls, fluorescent lighting. Jin-Ah's room has flowers by the window."
+
+[[world_rules]]
+name = "Gates and Dungeons"
+description = "Mysterious portals (Gates) appear randomly, leading to dangerous dungeons filled with monsters. If not cleared within a time limit, monsters pour into the real world (Dungeon Break)."
+visual_manifestation = "Gates are vertical ovals of crackling blue energy. Dungeons have varied environments — caves, forests, ruins."
+
+[[world_rules]]
+name = "Hunter Ranks"
+description = "Hunters are ranked S through E based on magical power. S-Rank hunters are national-level assets. Jin-Woo starts as E-Rank."
+visual_manifestation = "Rank badges on hunter gear. Higher ranks have more impressive auras visible around them."
+
+[[world_rules]]
+name = "Shadow Extraction"
+description = "Jin-Woo's unique ability to extract shadows from defeated enemies, turning them into loyal shadow soldiers that fight for him."
+visual_manifestation = "Black smoke/tendrils rise from defeated enemies. Shadow soldiers emerge from dark pools on the ground. They have a purple-black ethereal appearance."
+
+[art_style]
+overall = "manhwa"
+color_palette = "Dark and dramatic with high contrast. Blues and purples for shadow powers, warm tones for human scenes."
+line_style = "Clean, detailed line art with heavy use of screen tones for atmosphere."
+reference_works = ["Solo Leveling", "Tower of God", "The Beginning After the End"]
+notes = "Vertical scroll format. Heavy emphasis on dramatic splash panels for power reveals and combat."
